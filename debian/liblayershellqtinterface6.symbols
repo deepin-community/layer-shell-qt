@@ -12,7 +12,6 @@ libLayerShellQtInterface.so.6 liblayershellqtinterface6 #MINVER#
  _ZN12LayerShellQt20QWaylandLayerSurface16setExclusiveEdgeEj@Base 6.1.0
  _ZN12LayerShellQt20QWaylandLayerSurface16setExclusiveZoneEi@Base 6.1.0
  _ZN12LayerShellQt20QWaylandLayerSurface16staticMetaObjectE@Base 6.1.0
- _ZN12LayerShellQt20QWaylandLayerSurface17setWindowGeometryERK5QRect@Base 6.1.0
  _ZN12LayerShellQt20QWaylandLayerSurface21setXdgActivationTokenERK7QString@Base 6.1.0
  _ZN12LayerShellQt20QWaylandLayerSurface24setKeyboardInteractivityEj@Base 6.1.0
  _ZN12LayerShellQt20QWaylandLayerSurface25requestXdgActivationTokenEj@Base 6.1.0
@@ -72,17 +71,14 @@ libLayerShellQtInterface.so.6 liblayershellqtinterface6 #MINVER#
  _ZTIN12LayerShellQt20QWaylandLayerSurfaceE@Base 6.1.0
  _ZTIN12LayerShellQt29QWaylandLayerShellIntegrationE@Base 6.1.0
  _ZTIN12LayerShellQt6WindowE@Base 6.1.0
- _ZTIN15QtWaylandClient24QWaylandShellIntegrationE@Base 6.1.0
  _ZTIN15QtWaylandClient32QWaylandShellIntegrationTemplateIN12LayerShellQt29QWaylandLayerShellIntegrationEEE@Base 6.1.0
  _ZTSN12LayerShellQt20QWaylandLayerSurfaceE@Base 6.1.0
  _ZTSN12LayerShellQt29QWaylandLayerShellIntegrationE@Base 6.1.0
  _ZTSN12LayerShellQt6WindowE@Base 6.1.0
- _ZTSN15QtWaylandClient24QWaylandShellIntegrationE@Base 6.1.0
  _ZTSN15QtWaylandClient32QWaylandShellIntegrationTemplateIN12LayerShellQt29QWaylandLayerShellIntegrationEEE@Base 6.1.0
  _ZTVN12LayerShellQt20QWaylandLayerSurfaceE@Base 6.1.0
  _ZTVN12LayerShellQt29QWaylandLayerShellIntegrationE@Base 6.1.0
  _ZTVN12LayerShellQt6WindowE@Base 6.1.0
- _ZTVN15QtWaylandClient24QWaylandShellIntegrationE@Base 6.1.0
  _ZTVN15QtWaylandClient32QWaylandShellIntegrationTemplateIN12LayerShellQt29QWaylandLayerShellIntegrationEEE@Base 6.1.0
  (c++)"non-virtual thunk to LayerShellQt::QWaylandLayerShellIntegration::~QWaylandLayerShellIntegration()@Base" 6.1.0
  (c++)"non-virtual thunk to LayerShellQt::QWaylandLayerSurface::zwlr_layer_surface_v1_closed()@Base" 6.1.0
